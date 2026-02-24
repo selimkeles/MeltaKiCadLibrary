@@ -1,0 +1,15 @@
+# KiCad backup files
+*.bak
+*.bck
+_autosave-*
+
+# KiCad cache
+fp-info-cache
+*.lock
+
+# Downloaded source libs (not part of the library itself)
+DownloadedKiCadLibs/
+
+# Python
+__pycache__/
+*.pyc
